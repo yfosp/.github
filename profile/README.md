@@ -30,4 +30,5 @@ As part of this collaboration, **we encourage members of our open source communi
 [Join us in our Open Source Research Collaboration to advance preventive medicine & healthcare systems worldwide](https://forms.gle/JCpkf4Ya3L2c2xjf7) 👈
 
 ## Socials - follow us here and get the latest tech news 🌐
-[LinkedIn](https://www.linkedin.com/company/yfosp)
+[Organization LinkedIn](https://www.linkedin.com/company/yfosp)
+[Our CTO LinkedIn)(http://linkedin.com/in/melvincwng)
