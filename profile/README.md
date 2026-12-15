@@ -31,4 +31,5 @@ As part of this collaboration, **we encourage members of our open source communi
 
 ## Socials - follow us here and get the latest tech news 🌐
 [Organization LinkedIn](https://www.linkedin.com/company/yfosp)
-[Our CTO LinkedIn)(http://linkedin.com/in/melvincwng)
+
+[Our Beloved CTO LinkedIn](https://www.linkedin.com/in/melvincwng/) ❤️
